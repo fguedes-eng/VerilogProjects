@@ -1,0 +1,463 @@
+$date
+   Thu Dec 17 02:26:56 2026
+$end
+
+$version
+  2026.1
+  $dumpfile ("dump.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module SystolicArray_tb $end
+$var reg 1 ! clk_tb $end
+$var reg 1 " rst_tb $end
+$var reg 1 # en_tb $end
+$var reg 1 $ valid_out $end
+$var reg 32 % erros [31:0] $end
+$scope module dut $end
+$var wire 1 & clk $end
+$var wire 1 ' rst $end
+$var wire 1 ( en $end
+$var reg 1 $ valid_out $end
+$var reg 2 ) count [1:0] $end
+$var reg 3 * count_out [2:0] $end
+$var reg 2 + count_out_y [1:0] $end
+$var reg 1 , start $end
+$var reg 32 - row_comb [31:0] $end
+$var reg 32 . col_comb [31:0] $end
+$scope module gen_cols[0].gen_rows[0].pe $end
+$var wire 1 & clk $end
+$var wire 1 ( en $end
+$var wire 1 / start $end
+$var wire 1 ' rst $end
+$var wire 8 0 fmap_in [95:88] $end
+$var wire 8 1 w_in [71:64] $end
+$var wire 20 2 psum_in [239:220] $end
+$var reg 8 3 fmap_out [7:0] $end
+$var reg 20 4 psum_out [19:0] $end
+$var reg 8 5 stationary [7:0] $end
+$upscope $end
+$scope module gen_cols[0].gen_rows[1].pe $end
+$var wire 1 & clk $end
+$var wire 1 ( en $end
+$var wire 1 / start $end
+$var wire 1 ' rst $end
+$var wire 8 6 fmap_in [63:56] $end
+$var wire 8 7 w_in [47:40] $end
+$var wire 20 8 psum_in [179:160] $end
+$var reg 8 9 fmap_out [7:0] $end
+$var reg 20 : psum_out [19:0] $end
+$var reg 8 ; stationary [7:0] $end
+$upscope $end
+$scope module gen_cols[0].gen_rows[2].pe $end
+$var wire 1 & clk $end
+$var wire 1 ( en $end
+$var wire 1 / start $end
+$var wire 1 ' rst $end
+$var wire 8 < fmap_in [31:24] $end
+$var wire 8 = w_in [23:16] $end
+$var wire 20 > psum_in [119:100] $end
+$var reg 8 ? fmap_out [7:0] $end
+$var reg 20 @ psum_out [19:0] $end
+$var reg 8 A stationary [7:0] $end
+$upscope $end
+$scope module gen_cols[1].gen_rows[0].pe $end
+$var wire 1 & clk $end
+$var wire 1 ( en $end
+$var wire 1 / start $end
+$var wire 1 ' rst $end
+$var wire 8 B fmap_in [87:80] $end
+$var wire 8 C w_in [63:56] $end
+$var wire 20 D psum_in [219:200] $end
+$var reg 8 E fmap_out [7:0] $end
+$var reg 20 F psum_out [19:0] $end
+$var reg 8 G stationary [7:0] $end
+$upscope $end
+$scope module gen_cols[1].gen_rows[1].pe $end
+$var wire 1 & clk $end
+$var wire 1 ( en $end
+$var wire 1 / start $end
+$var wire 1 ' rst $end
+$var wire 8 H fmap_in [55:48] $end
+$var wire 8 I w_in [39:32] $end
+$var wire 20 J psum_in [159:140] $end
+$var reg 8 K fmap_out [7:0] $end
+$var reg 20 L psum_out [19:0] $end
+$var reg 8 M stationary [7:0] $end
+$upscope $end
+$scope module gen_cols[1].gen_rows[2].pe $end
+$var wire 1 & clk $end
+$var wire 1 ( en $end
+$var wire 1 / start $end
+$var wire 1 ' rst $end
+$var wire 8 N fmap_in [23:16] $end
+$var wire 8 O w_in [15:8] $end
+$var wire 20 P psum_in [99:80] $end
+$var reg 8 Q fmap_out [7:0] $end
+$var reg 20 R psum_out [19:0] $end
+$var reg 8 S stationary [7:0] $end
+$upscope $end
+$scope module gen_cols[2].gen_rows[0].pe $end
+$var wire 1 & clk $end
+$var wire 1 ( en $end
+$var wire 1 / start $end
+$var wire 1 ' rst $end
+$var wire 8 T fmap_in [79:72] $end
+$var wire 8 U w_in [55:48] $end
+$var wire 20 V psum_in [199:180] $end
+$var reg 8 W fmap_out [7:0] $end
+$var reg 20 X psum_out [19:0] $end
+$var reg 8 Y stationary [7:0] $end
+$upscope $end
+$scope module gen_cols[2].gen_rows[1].pe $end
+$var wire 1 & clk $end
+$var wire 1 ( en $end
+$var wire 1 / start $end
+$var wire 1 ' rst $end
+$var wire 8 Z fmap_in [47:40] $end
+$var wire 8 [ w_in [31:24] $end
+$var wire 20 \ psum_in [139:120] $end
+$var reg 8 ] fmap_out [7:0] $end
+$var reg 20 ^ psum_out [19:0] $end
+$var reg 8 _ stationary [7:0] $end
+$upscope $end
+$scope module gen_cols[2].gen_rows[2].pe $end
+$var wire 1 & clk $end
+$var wire 1 ( en $end
+$var wire 1 / start $end
+$var wire 1 ' rst $end
+$var wire 8 ` fmap_in [15:8] $end
+$var wire 8 a w_in [7:0] $end
+$var wire 20 b psum_in [79:60] $end
+$var reg 8 c fmap_out [7:0] $end
+$var reg 20 d psum_out [19:0] $end
+$var reg 8 e stationary [7:0] $end
+$upscope $end
+$upscope $end
+$scope begin Block58_27 $end
+$var reg 32 f r [31:0] $end
+$scope begin Block59_28 $end
+$var reg 32 g c [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin Block64_29 $end
+$var reg 32 h c [31:0] $end
+$scope begin Block65_30 $end
+$var reg 32 i s [31:0] $end
+$scope begin Block67_31 $end
+$var reg 32 j r [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope begin Block78_32 $end
+$var reg 32 k c [31:0] $end
+$scope begin Block79_33 $end
+$var reg 32 l s [31:0] $end
+$upscope $end
+$upscope $end
+$scope begin Block86_34 $end
+$var reg 32 m i [31:0] $end
+$upscope $end
+$scope begin Block94_35 $end
+$var reg 32 n c [31:0] $end
+$scope begin Block95_36 $end
+$var reg 32 o s [31:0] $end
+$upscope $end
+$upscope $end
+$scope task print_row $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+0!
+0"
+0#
+0$
+b0 %
+0&
+0'
+0(
+b0 )
+b0 *
+b0 +
+0,
+b11 -
+b0 .
+0/
+b1 0
+b1 1
+b0 2
+b0 3
+b0 4
+b0 5
+b0 6
+b10 7
+b0 8
+b0 9
+b0 :
+b0 ;
+b0 <
+b11 =
+b0 >
+b0 ?
+b0 @
+b0 A
+b0 B
+b10 C
+b0 D
+b0 E
+b0 F
+b0 G
+b0 H
+b11 I
+b0 J
+b0 K
+b0 L
+b0 M
+b0 N
+b11 O
+b0 P
+b0 Q
+b0 R
+b0 S
+b0 T
+b11 U
+b0 V
+b0 W
+b0 X
+b0 Y
+b0 Z
+b1 [
+b0 \
+b0 ]
+b0 ^
+b0 _
+b0 `
+b10 a
+b0 b
+b0 c
+b0 d
+b0 e
+b11 f
+b11 g
+b11 h
+b11 i
+b11 j
+b0 k
+b0 l
+b0 m
+b0 n
+b0 o
+$end
+
+#1000
+1!
+1&
+b11 .
+
+#2000
+0!
+0&
+
+#3000
+1!
+1&
+b11 .
+
+#4000
+0!
+1"
+0&
+1'
+
+#5000
+1!
+1&
+b11 .
+
+#6000
+0!
+0&
+
+#7000
+1!
+1#
+1&
+1(
+1,
+b11 .
+1/
+b1 5
+b10 ;
+b11 A
+b10 G
+b11 M
+b11 S
+b11 Y
+b1 _
+b10 e
+
+#8000
+0!
+0&
+
+#9000
+1!
+1&
+b1 )
+b1 *
+b11 -
+b11 .
+b0 0
+b1 3
+b1 4
+b1 8
+b1 B
+
+#10000
+0!
+0&
+
+#11000
+1!
+1&
+b10 )
+b10 *
+b11 -
+b11 .
+b0 3
+b0 4
+b1 6
+b0 8
+b1 :
+b1 >
+b0 B
+b1 E
+b10 F
+b10 J
+b1 T
+
+#12000
+0!
+0&
+
+#13000
+1!
+1&
+b11 *
+b11 .
+b0 6
+b1 9
+b10 :
+b10 >
+b1 @
+b0 E
+b0 F
+b1 H
+b0 J
+b10 L
+b10 P
+b0 T
+b1 W
+b11 X
+b11 \
+
+#14000
+0!
+0&
+
+#15000
+1!
+1&
+b100 *
+b11 .
+b0 9
+b0 :
+b1 <
+b0 >
+b10 @
+b0 H
+b1 K
+b11 L
+b11 P
+b10 R
+b0 W
+b0 X
+b1 Z
+b0 \
+b11 ^
+b11 b
+
+#16000
+0!
+0&
+
+#17000
+1!
+1&
+b101 *
+b11 .
+b1 ?
+b11 @
+b0 K
+b0 L
+b1 N
+b0 P
+b11 R
+b0 Z
+b1 ]
+b1 ^
+b1 b
+b11 d
+
+#18000
+0!
+0&
+
+#19000
+1!
+1&
+b1 +
+b11 .
+b1 Q
+b0 ]
+b0 ^
+b1 `
+b0 b
+b1 d
+
+#20000
+0!
+0&
+
+#21000
+1!
+1&
+b10 +
+b11 .
+b1 c
+b10 d
+
+#22000
+0!
+0&
+
+#23000
+1!
+1$
+1&
+b11 .
+
+#24000
+0!
+0&
+b11 k
+b11 l
+b11 m
+b11 n
+b11 o

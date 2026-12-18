@@ -1,0 +1,16 @@
+Array sistólico x CPU — animação de Y = Wᵀ·X
+
+Rodar:   python3 app.py          (precisa de python3-tk; Verilator 5+ é opcional)
+Atalhos: Espaço executa/pausa · ← → andam um ciclo · Home reinicia · End vai ao fim
+
+Arquivos
+  app.py          janela, controles, temas, verificação paralela no RTL
+  views.py        as três telas animadas (array, CPU, barra de corrida)
+  model.py        tempo e valores da animação (sem Tk)
+  themes.py       4 temas: Neon, Synthwave, Aurora, Solar (claro)
+  sim_backend.py  ponte com o Verilator (inalterado)
+  tb_file.sv, rtl/  testbench e RTL (inalterados)
+
+Contagem de ciclos
+  Array: 3N-1 (valid_out na borda 8 para N=3). Conferido no RTL para N=2..5, coluna a coluna de Y.
+  CPU:   N³ MACs x (ciclos/MAC). Modelo ideal: sem custo de laço nem de memória. Ajustável no app.

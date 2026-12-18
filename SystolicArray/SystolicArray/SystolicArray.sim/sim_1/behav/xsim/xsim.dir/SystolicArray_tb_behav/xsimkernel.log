@@ -2,3 +2,6 @@ Running: xsim.dir/SystolicArray_tb_behav/xsimk.exe -simmode gui -wdb SystolicArr
 Design successfully loaded
 Design Loading Memory Usage: 19180 KB (Peak: 19180 KB)
 Design Loading CPU Usage: 109 ms
+Simulation completed
+Simulation Memory Usage: 20284 KB (Peak: 20284 KB)
+Simulation CPU Usage: 140 ms
